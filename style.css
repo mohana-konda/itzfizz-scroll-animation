@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  overflow-x: hidden;
+}
+
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Heading */
+.headline {
+  position: absolute;
+  top: 10%;
+  font-size: 4.5rem;
+  color: white;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+/* Image */
+.main-image {
+  width: 420px;
+  border-radius: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+/* Stats container */
+.stats {
+  position: absolute;
+  bottom: 15%;
+  display: flex;
+  gap: 40px;
+}
+
+/* Stats box */
+.stat {
+  padding: 20px 30px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Colors matching background */
+.stat1 {
+  background: rgba(255, 99, 132, 0.85);
+}
+
+.stat2 {
+  background: rgba(54, 162, 235, 0.85);
+}
+
+.stat3 {
+  background: rgba(75, 192, 192, 0.85);
+}
+
+/* Hover effect */
+.stat:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.4);
+}
+
+.brand {
+  background: linear-gradient(90deg, #ff6ec4, #7873f5, #4ade80);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s linear infinite;
+}
+
+/* Gradient animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
